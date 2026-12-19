@@ -7,6 +7,8 @@ Personal Homebrew formulae by Jordan.
 Install the [custom Helix build](https://github.com/jkeddari/helix/releases) with automatic reload and formatting on save.
 
 ```sh
+brew tap jkeddari/tap
+brew trust --formula jkeddari/tap/helix-custom
 brew install jkeddari/tap/helix-custom
 ```
 
